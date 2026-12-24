@@ -4,7 +4,7 @@ A simple web app that helps students plan tasks and study in focused 25-minute s
 
 ## Live demo
 
-(add your GitHub Pages link here in Part F)
+https://damia-ai-upsi.github.io/study-session-planner/
 
 ## Features
 - Add, tick and delete study tasks
